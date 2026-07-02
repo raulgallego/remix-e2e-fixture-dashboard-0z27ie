@@ -1,0 +1,12 @@
+{
+  "customers": [
+    {
+      "name": "Placeholder Name",
+      "email": "user@example.com"
+    },
+    {
+      "name": "Placeholder Name",
+      "email": "user@example.com"
+    }
+  ]
+}
